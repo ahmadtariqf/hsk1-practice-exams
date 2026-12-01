@@ -1,5 +1,7 @@
 # Chinese practice room
 
+[Open the practice exams](https://ahmadtariqf.github.io/hsk1-practice-exams/)
+
 13 Chinese beginner practice papers (A-M), with 540 questions in total. Three original 40-question papers plus 10 additional mixed papers ranging from 30 to 60 questions.
 
 ## Use
